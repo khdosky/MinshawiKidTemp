@@ -1,0 +1,800 @@
+[
+  {
+    "id": 1,
+    "name": "Al-Fatihah",
+    "arabic": "الفاتحة",
+    "verses": 7,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/001.mp3"
+  },
+  {
+    "id": 2,
+    "name": "Al-Baqarah",
+    "arabic": "البقرة",
+    "verses": 286,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/002.mp3"
+  },
+  {
+    "id": 3,
+    "name": "Ali Imran",
+    "arabic": "آل عمران",
+    "verses": 200,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/003.mp3"
+  },
+  {
+    "id": 4,
+    "name": "An-Nisa",
+    "arabic": "النساء",
+    "verses": 176,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/004.mp3"
+  },
+  {
+    "id": 5,
+    "name": "Al-Maidah",
+    "arabic": "المائدة",
+    "verses": 120,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/005.mp3"
+  },
+  {
+    "id": 6,
+    "name": "Al-Anam",
+    "arabic": "الأنعام",
+    "verses": 165,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/006.mp3"
+  },
+  {
+    "id": 7,
+    "name": "Al-Araf",
+    "arabic": "الأعراف",
+    "verses": 206,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/007.mp3"
+  },
+  {
+    "id": 8,
+    "name": "Al-Anfal",
+    "arabic": "الأنفال",
+    "verses": 75,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/008.mp3"
+  },
+  {
+    "id": 9,
+    "name": "At-Tawbah",
+    "arabic": "التوبة",
+    "verses": 129,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/009.mp3"
+  },
+  {
+    "id": 10,
+    "name": "Yunus",
+    "arabic": "يونس",
+    "verses": 109,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/010.mp3"
+  },
+  {
+    "id": 11,
+    "name": "Hud",
+    "arabic": "هود",
+    "verses": 123,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/011.mp3"
+  },
+  {
+    "id": 12,
+    "name": "Yusuf",
+    "arabic": "يوسف",
+    "verses": 111,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/012.mp3"
+  },
+  {
+    "id": 13,
+    "name": "Ar-Rad",
+    "arabic": "الرعد",
+    "verses": 43,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/013.mp3"
+  },
+  {
+    "id": 14,
+    "name": "Ibrahim",
+    "arabic": "إبراهيم",
+    "verses": 52,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/014.mp3"
+  },
+  {
+    "id": 15,
+    "name": "Al-Hijr",
+    "arabic": "الحجر",
+    "verses": 99,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/015.mp3"
+  },
+  {
+    "id": 16,
+    "name": "An-Nahl",
+    "arabic": "النحل",
+    "verses": 128,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/016.mp3"
+  },
+  {
+    "id": 17,
+    "name": "Al-Isra",
+    "arabic": "الإسراء",
+    "verses": 111,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/017.mp3"
+  },
+  {
+    "id": 18,
+    "name": "Al-Kahf",
+    "arabic": "الكهف",
+    "verses": 110,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/018.mp3"
+  },
+  {
+    "id": 19,
+    "name": "Maryam",
+    "arabic": "مريم",
+    "verses": 98,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/019.mp3"
+  },
+  {
+    "id": 20,
+    "name": "Ta-Ha",
+    "arabic": "طه",
+    "verses": 135,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/020.mp3"
+  },
+  {
+    "id": 21,
+    "name": "Al-Anbiya",
+    "arabic": "الأنبياء",
+    "verses": 112,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/021.mp3"
+  },
+  {
+    "id": 22,
+    "name": "Al-Hajj",
+    "arabic": "الحج",
+    "verses": 78,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/022.mp3"
+  },
+  {
+    "id": 23,
+    "name": "Al-Muminun",
+    "arabic": "المؤمنون",
+    "verses": 118,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/023.mp3"
+  },
+  {
+    "id": 24,
+    "name": "An-Nur",
+    "arabic": "النور",
+    "verses": 64,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/024.mp3"
+  },
+  {
+    "id": 25,
+    "name": "Al-Furqan",
+    "arabic": "الفرقان",
+    "verses": 77,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/025.mp3"
+  },
+  {
+    "id": 26,
+    "name": "Ash-Shuara",
+    "arabic": "الشعراء",
+    "verses": 227,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/026.mp3"
+  },
+  {
+    "id": 27,
+    "name": "An-Naml",
+    "arabic": "النمل",
+    "verses": 93,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/027.mp3"
+  },
+  {
+    "id": 28,
+    "name": "Al-Qasas",
+    "arabic": "القصص",
+    "verses": 88,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/028.mp3"
+  },
+  {
+    "id": 29,
+    "name": "Al-Ankabut",
+    "arabic": "العنكبوت",
+    "verses": 69,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/029.mp3"
+  },
+  {
+    "id": 30,
+    "name": "Ar-Rum",
+    "arabic": "الروم",
+    "verses": 60,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/030.mp3"
+  },
+  {
+    "id": 31,
+    "name": "Luqman",
+    "arabic": "لقمان",
+    "verses": 34,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/031.mp3"
+  },
+  {
+    "id": 32,
+    "name": "As-Sajdah",
+    "arabic": "السجدة",
+    "verses": 30,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/032.mp3"
+  },
+  {
+    "id": 33,
+    "name": "Al-Ahzab",
+    "arabic": "الأحزاب",
+    "verses": 73,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/033.mp3"
+  },
+  {
+    "id": 34,
+    "name": "Saba",
+    "arabic": "سبأ",
+    "verses": 54,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/034.mp3"
+  },
+  {
+    "id": 35,
+    "name": "Fatir",
+    "arabic": "فاطر",
+    "verses": 45,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/035.mp3"
+  },
+  {
+    "id": 36,
+    "name": "Ya-Sin",
+    "arabic": "يس",
+    "verses": 83,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/036.mp3"
+  },
+  {
+    "id": 37,
+    "name": "As-Saffat",
+    "arabic": "الصافات",
+    "verses": 182,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/037.mp3"
+  },
+  {
+    "id": 38,
+    "name": "Sad",
+    "arabic": "ص",
+    "verses": 88,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/038.mp3"
+  },
+  {
+    "id": 39,
+    "name": "Az-Zumar",
+    "arabic": "الزمر",
+    "verses": 75,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/039.mp3"
+  },
+  {
+    "id": 40,
+    "name": "Ghafir",
+    "arabic": "غافر",
+    "verses": 85,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/040.mp3"
+  },
+  {
+    "id": 41,
+    "name": "Fussilat",
+    "arabic": "فصلت",
+    "verses": 54,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/041.mp3"
+  },
+  {
+    "id": 42,
+    "name": "Ash-Shura",
+    "arabic": "الشورى",
+    "verses": 53,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/042.mp3"
+  },
+  {
+    "id": 43,
+    "name": "Az-Zukhruf",
+    "arabic": "الزخرف",
+    "verses": 89,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/043.mp3"
+  },
+  {
+    "id": 44,
+    "name": "Ad-Dukhan",
+    "arabic": "الدخان",
+    "verses": 59,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/044.mp3"
+  },
+  {
+    "id": 45,
+    "name": "Al-Jathiyah",
+    "arabic": "الجاثية",
+    "verses": 37,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/045.mp3"
+  },
+  {
+    "id": 46,
+    "name": "Al-Ahqaf",
+    "arabic": "الأحقاف",
+    "verses": 35,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/046.mp3"
+  },
+  {
+    "id": 47,
+    "name": "Muhammad",
+    "arabic": "محمد",
+    "verses": 38,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/047.mp3"
+  },
+  {
+    "id": 48,
+    "name": "Al-Fath",
+    "arabic": "الفتح",
+    "verses": 29,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/048.mp3"
+  },
+  {
+    "id": 49,
+    "name": "Al-Hujurat",
+    "arabic": "الحجرات",
+    "verses": 18,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/049.mp3"
+  },
+  {
+    "id": 50,
+    "name": "Qaf",
+    "arabic": "ق",
+    "verses": 45,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/050.mp3"
+  },
+  {
+    "id": 51,
+    "name": "Adh-Dhariyat",
+    "arabic": "الذاريات",
+    "verses": 60,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/051.mp3"
+  },
+  {
+    "id": 52,
+    "name": "At-Tur",
+    "arabic": "الطور",
+    "verses": 49,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/052.mp3"
+  },
+  {
+    "id": 53,
+    "name": "An-Najm",
+    "arabic": "النجم",
+    "verses": 62,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/053.mp3"
+  },
+  {
+    "id": 54,
+    "name": "Al-Qamar",
+    "arabic": "القمر",
+    "verses": 55,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/054.mp3"
+  },
+  {
+    "id": 55,
+    "name": "Ar-Rahman",
+    "arabic": "الرحمن",
+    "verses": 78,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/055.mp3"
+  },
+  {
+    "id": 56,
+    "name": "Al-Waqiah",
+    "arabic": "الواقعة",
+    "verses": 96,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/056.mp3"
+  },
+  {
+    "id": 57,
+    "name": "Al-Hadid",
+    "arabic": "الحديد",
+    "verses": 29,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/057.mp3"
+  },
+  {
+    "id": 58,
+    "name": "Al-Mujadilah",
+    "arabic": "المجادلة",
+    "verses": 22,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/058.mp3"
+  },
+  {
+    "id": 59,
+    "name": "Al-Hashr",
+    "arabic": "الحشر",
+    "verses": 24,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/059.mp3"
+  },
+  {
+    "id": 60,
+    "name": "Al-Mumtahanah",
+    "arabic": "الممتحنة",
+    "verses": 13,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/060.mp3"
+  },
+  {
+    "id": 61,
+    "name": "As-Saff",
+    "arabic": "الصف",
+    "verses": 14,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/061.mp3"
+  },
+  {
+    "id": 62,
+    "name": "Al-Jumuah",
+    "arabic": "الجمعة",
+    "verses": 11,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/062.mp3"
+  },
+  {
+    "id": 63,
+    "name": "Al-Munafiqun",
+    "arabic": "المنافقون",
+    "verses": 11,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/063.mp3"
+  },
+  {
+    "id": 64,
+    "name": "At-Taghabun",
+    "arabic": "التغابن",
+    "verses": 18,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/064.mp3"
+  },
+  {
+    "id": 65,
+    "name": "At-Talaq",
+    "arabic": "الطلاق",
+    "verses": 12,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/065.mp3"
+  },
+  {
+    "id": 66,
+    "name": "At-Tahrim",
+    "arabic": "التحريم",
+    "verses": 12,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/066.mp3"
+  },
+  {
+    "id": 67,
+    "name": "Al-Mulk",
+    "arabic": "الملك",
+    "verses": 30,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/067.mp3"
+  },
+  {
+    "id": 68,
+    "name": "Al-Qalam",
+    "arabic": "القلم",
+    "verses": 52,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/068.mp3"
+  },
+  {
+    "id": 69,
+    "name": "Al-Haqqah",
+    "arabic": "الحاقة",
+    "verses": 52,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/069.mp3"
+  },
+  {
+    "id": 70,
+    "name": "Al-Maarij",
+    "arabic": "المعارج",
+    "verses": 44,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/070.mp3"
+  },
+  {
+    "id": 71,
+    "name": "Nuh",
+    "arabic": "نوح",
+    "verses": 28,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/071.mp3"
+  },
+  {
+    "id": 72,
+    "name": "Al-Jinn",
+    "arabic": "الجن",
+    "verses": 28,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/072.mp3"
+  },
+  {
+    "id": 73,
+    "name": "Al-Muzzammil",
+    "arabic": "المزمل",
+    "verses": 20,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/073.mp3"
+  },
+  {
+    "id": 74,
+    "name": "Al-Muddaththir",
+    "arabic": "المدثر",
+    "verses": 56,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/074.mp3"
+  },
+  {
+    "id": 75,
+    "name": "Al-Qiyamah",
+    "arabic": "القيامة",
+    "verses": 40,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/075.mp3"
+  },
+  {
+    "id": 76,
+    "name": "Al-Insan",
+    "arabic": "الإنسان",
+    "verses": 31,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/076.mp3"
+  },
+  {
+    "id": 77,
+    "name": "Al-Mursalat",
+    "arabic": "المرسلات",
+    "verses": 50,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/077.mp3"
+  },
+  {
+    "id": 78,
+    "name": "An-Naba",
+    "arabic": "النبأ",
+    "verses": 40,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/078.mp3"
+  },
+  {
+    "id": 79,
+    "name": "An-Naziat",
+    "arabic": "النازعات",
+    "verses": 46,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/079.mp3"
+  },
+  {
+    "id": 80,
+    "name": "Abasa",
+    "arabic": "عبس",
+    "verses": 42,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/080.mp3"
+  },
+  {
+    "id": 81,
+    "name": "At-Takwir",
+    "arabic": "التكوير",
+    "verses": 29,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/081.mp3"
+  },
+  {
+    "id": 82,
+    "name": "Al-Infitar",
+    "arabic": "الانفطار",
+    "verses": 19,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/082.mp3"
+  },
+  {
+    "id": 83,
+    "name": "Al-Mutaffifin",
+    "arabic": "المطففين",
+    "verses": 36,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/083.mp3"
+  },
+  {
+    "id": 84,
+    "name": "Al-Inshiqaq",
+    "arabic": "الانشقاق",
+    "verses": 25,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/084.mp3"
+  },
+  {
+    "id": 85,
+    "name": "Al-Buruj",
+    "arabic": "البروج",
+    "verses": 22,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/085.mp3"
+  },
+  {
+    "id": 86,
+    "name": "At-Tariq",
+    "arabic": "الطارق",
+    "verses": 17,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/086.mp3"
+  },
+  {
+    "id": 87,
+    "name": "Al-Ala",
+    "arabic": "الأعلى",
+    "verses": 19,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/087.mp3"
+  },
+  {
+    "id": 88,
+    "name": "Al-Ghashiyah",
+    "arabic": "الغاشية",
+    "verses": 26,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/088.mp3"
+  },
+  {
+    "id": 89,
+    "name": "Al-Fajr",
+    "arabic": "الفجر",
+    "verses": 30,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/089.mp3"
+  },
+  {
+    "id": 90,
+    "name": "Al-Balad",
+    "arabic": "البلد",
+    "verses": 20,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/090.mp3"
+  },
+  {
+    "id": 91,
+    "name": "Ash-Shams",
+    "arabic": "الشمس",
+    "verses": 15,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/091.mp3"
+  },
+  {
+    "id": 92,
+    "name": "Al-Layl",
+    "arabic": "الليل",
+    "verses": 21,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/092.mp3"
+  },
+  {
+    "id": 93,
+    "name": "Ad-Duha",
+    "arabic": "الضحى",
+    "verses": 11,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/093.mp3"
+  },
+  {
+    "id": 94,
+    "name": "Ash-Sharh",
+    "arabic": "الشرح",
+    "verses": 8,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/094.mp3"
+  },
+  {
+    "id": 95,
+    "name": "At-Tin",
+    "arabic": "التين",
+    "verses": 8,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/095.mp3"
+  },
+  {
+    "id": 96,
+    "name": "Al-Alaq",
+    "arabic": "العلق",
+    "verses": 19,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/096.mp3"
+  },
+  {
+    "id": 97,
+    "name": "Al-Qadr",
+    "arabic": "القدر",
+    "verses": 5,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/097.mp3"
+  },
+  {
+    "id": 98,
+    "name": "Al-Bayyinah",
+    "arabic": "البينة",
+    "verses": 8,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/098.mp3"
+  },
+  {
+    "id": 99,
+    "name": "Az-Zalzalah",
+    "arabic": "الزلزلة",
+    "verses": 8,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/099.mp3"
+  },
+  {
+    "id": 100,
+    "name": "Al-Adiyat",
+    "arabic": "العاديات",
+    "verses": 11,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/100.mp3"
+  },
+  {
+    "id": 101,
+    "name": "Al-Qariah",
+    "arabic": "القارعة",
+    "verses": 11,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/101.mp3"
+  },
+  {
+    "id": 102,
+    "name": "At-Takathur",
+    "arabic": "التكاثر",
+    "verses": 8,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/102.mp3"
+  },
+  {
+    "id": 103,
+    "name": "Al-Asr",
+    "arabic": "العصر",
+    "verses": 3,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/103.mp3"
+  },
+  {
+    "id": 104,
+    "name": "Al-Humazah",
+    "arabic": "الهمزة",
+    "verses": 9,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/104.mp3"
+  },
+  {
+    "id": 105,
+    "name": "Al-Fil",
+    "arabic": "الفيل",
+    "verses": 5,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/105.mp3"
+  },
+  {
+    "id": 106,
+    "name": "Quraysh",
+    "arabic": "قريش",
+    "verses": 4,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/106.mp3"
+  },
+  {
+    "id": 107,
+    "name": "Al-Maun",
+    "arabic": "الماعون",
+    "verses": 7,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/107.mp3"
+  },
+  {
+    "id": 108,
+    "name": "Al-Kawthar",
+    "arabic": "الكوثر",
+    "verses": 3,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/108.mp3"
+  },
+  {
+    "id": 109,
+    "name": "Al-Kafirun",
+    "arabic": "الكافرون",
+    "verses": 6,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/109.mp3"
+  },
+  {
+    "id": 110,
+    "name": "An-Nasr",
+    "arabic": "النصر",
+    "verses": 3,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/110.mp3"
+  },
+  {
+    "id": 111,
+    "name": "Al-Masad",
+    "arabic": "المسد",
+    "verses": 5,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/111.mp3"
+  },
+  {
+    "id": 112,
+    "name": "Al-Ikhlas",
+    "arabic": "الإخلاص",
+    "verses": 4,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/112.mp3"
+  },
+  {
+    "id": 113,
+    "name": "Al-Falaq",
+    "arabic": "الفلق",
+    "verses": 5,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/113.mp3"
+  },
+  {
+    "id": 114,
+    "name": "An-Nas",
+    "arabic": "الناس",
+    "verses": 6,
+    "url": "https://archive.org/download/quran-minshawi-child-repeat/114.mp3"
+  }
+]
