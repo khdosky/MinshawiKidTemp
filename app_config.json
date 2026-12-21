@@ -3,5 +3,12 @@
   "app_name": "Al-Minshawi Quran",
   "show_recent": true,
   "show_favourites": true,
-  "show_search": true
+  "show_search": true,
+  "ads_enabled": true,
+  "ad_banner_id": "ca-app-pub-5096224919078346/6027343836",
+  "ad_interstitial_id": "ca-app-pub-5096224919078346/5392919014",
+  "ad_app_open_id": "ca-app-pub-5096224919078346/2766755670",
+  "ad_rewarded_id": "ca-app-pub-5096224919078346/5854110136",
+  "ad_rewarded_interstitial_id": "ca-app-pub-5096224919078346/1485463598",
+  "ad_native_id": "ca-app-pub-5096224919078346/5720222078"
 }
