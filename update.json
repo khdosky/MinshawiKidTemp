@@ -1,8 +1,8 @@
 {
-  "latest_version_code": 1,
-  "latest_version_name": "1.0",
-  "title": "A new version is available",
-  "message": "Update for the latest improvements.",
-  "store_url": "",
-  "enabled": false
+  "enabled": false,
+  "latest_version_code": 2,
+  "latest_version_name": "1.1",
+  "title": "Update Available",
+  "message": "A new version of Al-Minshawi Quran is available on the Play Store with new features and improvements.",
+  "store_url": "https://play.google.com/store/apps/details?id=com.tuimultipurpose.minshawikid"
 }
